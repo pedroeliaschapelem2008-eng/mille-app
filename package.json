@@ -1,0 +1,17 @@
+{
+  "name": "mille-app",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-native": "^0.71.0",
+    "expo": "^49.0.0",
+    "tailwindcss-react-native": "^2.0.0",
+    "nativewind": "^1.0.0",
+    "lucide-react-native": "^0.2.0",
+    "@react-navigation/native": "^6.0.0",
+    "@react-navigation/native-stack": "^6.0.0",
+    "@react-native-async-storage/async-storage": "^1.17.0"
+  }
+}
